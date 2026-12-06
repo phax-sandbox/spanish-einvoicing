@@ -9,7 +9,7 @@ repository, including its history.
 
 Everything below is derived from the documents stored in this repository, not from secondary sources.
 
-Status: 2026-11-23.
+Status: 2026-12-06.
 
 ## Why this is relevant for phase4
 
@@ -42,6 +42,10 @@ See [AS4-relevance.md](AS4-relevance.md) for the detailed analysis and the list 
   service catalogue re-uploaded with minor corrections
 * 2026-11-23 - error code lists (`errores_*.properties`) and the BG/BT to UBL 2.5 XPath lists on
   the portal (date of the HTTP `Last-Modified` header; the first publication may be earlier)
+* 2026-11-24 - validation description v0.1.1 (new section on technical errors)
+* 2026-11-30 - service catalogue v0.1.7 (SOAP 1.2 Faults, query rate limit, download delay) and
+  revised error code lists; request examples 02-09 corrected between 2026-11-16 and 2026-11-23
+  (all now SOAP 1.2)
 * ~2027-08-06 - latest date for the SPFE to be available (Order DA segunda: at least two months
   before the first effective application)
 * ~2027-10-06 - e-invoicing and payment reporting for turnover > EUR 8 m; obligations for private
@@ -64,6 +68,7 @@ an entry into force on 2026-10-01.
 | [aeat/2026-10-29-documentacion-spfe/](aeat/2026-10-29-documentacion-spfe/) | Revised documentation: Anexo I and II, WSDL package with SOAP 1.2 bindings, service catalogue v0.1.3, input/output formats v0.1.2, SendInvoice example. Unchanged files are not repeated |
 | [aeat/2026-11-13-documentacion-spfe/](aeat/2026-11-13-documentacion-spfe/) | Service catalogue v0.1.5 and the request/response examples 02-09 for all other services. Unchanged files are not repeated |
 | [aeat/2026-11-23-documentacion-spfe/](aeat/2026-11-23-documentacion-spfe/) | Business rules for Anexo I (BR-ES-1 to BR-ES-31 plus rules per regime and VAT category) and Anexo II, both v0.1 of 2026-11-19 and still drafts; error code lists (business `RULE_*` and technical 4xxx/5xxx/8xxx); BG/BT to UBL 2.5 XPath lists incl. BG-ES/BT-ES; WSDL package (only `LEEME.txt` changed); service catalogue v0.1.5 (revision table and one endpoint corrected). Unchanged files are not repeated. No Schematron or other machine-readable rules |
+| [aeat/2026-12-06-documentacion-spfe/](aeat/2026-12-06-documentacion-spfe/) | Service catalogue v0.1.7 (2026-11-30); validation description v0.1.1 (2026-11-24); revised error code lists (2026-11-30, `errores_tecnicos` now UTF-8); request/response examples 02-04 and 06-09 as re-published 2026-11-19/23 (example 05 is unchanged). Unchanged files are not repeated. Still no Schematron or other machine-readable rules |
 
 In each `documentacion-spfe` folder, `soap/` and `wsdl/` hold the extracted contents of the ZIP
 files next to them.
@@ -71,7 +76,8 @@ files next to them.
 `*.txt` files are `pdftotext -layout` extractions of the PDF next to them, kept for searching.
 
 `*.properties` files are stored byte-for-byte as downloaded: CRLF line endings, the `errores_*`
-files in ISO-8859-1.
+files in ISO-8859-1 - except `errores_tecnicos.properties` of 2026-11-30, which AEAT switched to
+UTF-8 while `errores_negocio.properties` stayed ISO-8859-1.
 
 ## Source pages
 

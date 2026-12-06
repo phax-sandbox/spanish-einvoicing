@@ -1,6 +1,6 @@
 # AS4 relevance of the Spanish B2B e-invoicing mandate
 
-Status: 2026-11-13.
+Status: 2026-12-06.
 
 **Dear reader:** this file answers one question - *what does the Spanish mandatory B2B
 e-invoicing system mean for an AS4 implementation such as phase4?* Read section 1 first: the
@@ -27,13 +27,20 @@ History of this file:
   all services plus the service catalogue v0.1.5 (`aeat/2026-11-13-documentacion-spfe/`). Values
   in section 2 are now taken from the WSDLs and example files instead of the slide screenshots.
   Points that changed in this pass are marked **(updated 2026-11-13)**.
+* **2026-12-06** - service catalogue v0.1.7, validation description v0.1.1, revised error code
+  lists and corrected request/response examples (`aeat/2026-12-06-documentacion-spfe/`). The
+  SOAP 1.1 request examples are gone. Points that changed in this pass are marked
+  **(updated 2026-12-06)**.
 
 Still unpublished as of 2026-11-13, and therefore still unknown:
 
 * the XSDs of the Spanish extensions and the Schematron files. **(updated 2026-11-23)** The error
   code lists and the business rules (as draft PDFs) are now published, see
   `aeat/2026-11-23-documentacion-spfe/`. The code `SPFE-GEN-45` from the examples is not in them;
-* access details for the PRE test environment (the endpoints are in the WSDLs);
+* access details for the PRE test environment (the endpoints are in the WSDLs).
+  **(updated 2026-12-06)** AEAT announced that the certificate of its test environments changes
+  on 2026-12-10, with a new root and intermediate CA - a client of the PRE endpoints must trust
+  the new chain;
 * an authoritative statement on Anexo I - the version on the developer portal (2026-10-21)
   differs from the one in the BOE, see section 4.
 
@@ -186,13 +193,20 @@ The 2026-10-16 version of the package still used SOAP 1.1 bindings; the switch t
 with the 2026-10-29 revision, and both PDFs (*Catálogo de servicios web*, *Formatos de entrada y
 salida*) now say "SOAP 1.2 modo Document".
 
-**The SOAP version is still not consistent across the examples (updated 2026-11-13).** The
-September deck showed SOAP 1.1 for cancellation (slide 28) and status changes (slide 38). The
-example files published on 2026-11-10 repeat exactly this: the **requests** of CancelInvoice,
-CustomerInvoiceEvents and SupplierInvoiceEvents use the SOAP **1.1** envelope namespace
-`http://schemas.xmlsoap.org/soap/envelope/`, while all other requests and **all** responses use
-SOAP 1.2 (`http://www.w3.org/2003/05/soap-envelope`). The WSDLs only allow SOAP 1.2, so these three
-examples look stale - but AEAT has not said so.
+**The examples are SOAP 1.2 throughout (updated 2026-12-06).** The September deck showed
+SOAP 1.1 for cancellation (slide 28) and status changes (slide 38), and the example files of
+2026-11-10 repeated this for the **requests** of CancelInvoice, CustomerInvoiceEvents and
+SupplierInvoiceEvents. AEAT re-published these three examples (files dated 2026-11-16) with the
+SOAP 1.2 envelope namespace `http://www.w3.org/2003/05/soap-envelope`, so every example now
+matches the SOAP 1.2-only WSDLs.
+
+**SOAP Faults (updated 2026-12-06).** The *Catálogo de servicios web* v0.1.7 (2026-11-30),
+section 5.1, now describes the Fault in SOAP 1.2 terms: `env:Receiver` - resend because of a
+server failure, `env:Sender` - incorrect request, see `Reason`. The *Descripción de validaciones*
+v0.1.1 (2026-11-24), new section 5, still speaks of `env:Client` / `env:Server` in `faultcode`,
+which are the SOAP 1.1 terms; it classifies the technical codes `4xxx` as client errors (fix
+before resending) and `5xxx` as server errors (retry with progressive back-off, then report to
+AEAT). The `8xxx` codes (ebXML header checks) are not covered by that classification.
 
 Service / Action values (note the **CEN namespace, not a Spanish one**)
 **(updated 2026-11-13** - now taken from the example files; the earlier table came from the
@@ -226,6 +240,9 @@ then either `IssueStartDate` / `IssueEndDate` (dates) or `RegistrationStartDate`
 `RegistrationEndDate` (date-times), and `SequenceID` to continue a paged result. Selecting by
 issue date and filtering by the final status of issuer and/or recipient were added in the
 *Catálogo de servicios web* v0.1.5 (2026-11-03); there is no example for the status filter yet.
+**(updated 2026-12-06)** Catalogue v0.1.7 limits both query services to **at most one request per
+hour per issuer or recipient** (depending on the role used); integrators must enforce this on
+their side, and AEAT monitors usage and may act against abuse.
 The slide notes that both dates must fall inside the same period and fiscal year, and flags the
 time zone. Query-by-ID uses the same `Role` property plus an `ApplicationResponse` payload. The
 download requests use the same property, but spelt **`role`** - ebMS property names are
@@ -250,6 +267,13 @@ The validation service (called `InvoiceValidation` until 2026-10-29) is the only
 ebXML envelope. It checks a single invoice (syntax, EN 16931 semantics, SPFE business rules),
 does not register it in the SPFE, and will not be available in production (catalogue v0.1.5,
 section 6.10).
+
+**Download delay (updated 2026-12-06).** Both download services only return an invoice after a
+configurable delay since its submission - currently **10 minutes in PRE**, the production value
+is not yet defined (catalogue v0.1.7, sections 6.6 and 6.7). An earlier request fails with the
+new technical error `4028`. Download by localizador now has its own restrictions section: at most
+100 invoices, the role must be given, and an invoice without a localizador is answered with
+HTTP 400 and an empty `href`.
 
 Note the endpoint naming: `GetInvoicesSOAP` is the query **by ID** and
 `GetRegisteredInvoiceSOAP` the query **by filter**, i.e. the plural/singular is the opposite of
@@ -326,8 +350,8 @@ The envelope is ebMS 3.0, but the exchange is not the AS4 profile:
    UUID everywhere. But the responses of CancelInvoice and both status-event services carry
    **no `RefToMessageId`** and reuse the request's `MessageId`, and the DownloadInvoicesByLOC
    response refers to `download-invoices-1233` while the request was `download-invoices-123`.
-8. **SOAP 1.1 in three request examples** although the WSDLs are SOAP 1.2 only - see above. AS4
-   requires SOAP 1.2.
+8. ~~**SOAP 1.1 in three request examples**~~ **(updated 2026-12-06)** fixed by AEAT; all
+   examples are SOAP 1.2 now.
 9. **Business status inside `PartProperties`** on download responses, which no AS4 profile defines.
 
 Net effect **(updated 2026-11-13)**: phase4 cannot talk to the SPFE out of the box, but it is
@@ -461,9 +485,9 @@ but the mechanism to discover a counterparty's endpoint and certificate is not r
     expected to interact with client-side retry behaviour?
 15. Will AEAT publish the ebXML envelope as a documented profile, or only as WSDLs plus examples?
     **(updated 2026-11-13)** So far only WSDLs, examples and the two PDFs.
-16. **Which SOAP version?** Mostly answered: the WSDLs are SOAP 1.2 only since 2026-10-29. Open:
-    the request examples of CancelInvoice, CustomerInvoiceEvents and SupplierInvoiceEvents still
-    use SOAP 1.1 - stale examples, or does the SPFE accept SOAP 1.1 there?
+16. ~~**Which SOAP version?**~~ Answered: SOAP 1.2. The WSDLs are SOAP 1.2 only since
+    2026-10-29, and **(updated 2026-12-06)** the three SOAP 1.1 request examples were corrected.
+    Remaining nit: the validation description still names the SOAP 1.1 fault codes.
 17. ~~Why do request and response use different Service/Action values for submission?~~
     Answered by the example files: request and response use the same pair, and all Actions are
     upper case.
@@ -491,7 +515,7 @@ but the mechanism to discover a counterparty's endpoint and certificate is not r
   If the Spanish market converges there, `phase4-profile-peppol` / `phase4-peppol-client`
   already cover it with no new code.
 * A `phase4-profile-spain` module only becomes meaningful once a Spanish AS4 usage profile
-  actually exists - from the Ministry, AEAT, or an industry association. As of 2026-11-13
+  actually exists - from the Ministry, AEAT, or an industry association. As of 2026-12-06
   there is none.
 * The useful interim deliverable is documentation on running phase4 with **per-counterparty
   PModes**, which is what Art. 7.4 plus Art. 9 effectively force.
@@ -516,6 +540,10 @@ All quotes above come from:
   SOAP 1.2 bindings, service catalogue v0.1.3, input/output formats v0.1.2, SendInvoice example
 * `aeat/2026-11-13-documentacion-spfe/` - service catalogue v0.1.5 and the request/response
   examples 02-09 for all other services (files dated 2026-11-10)
+* `aeat/2026-11-23-documentacion-spfe/` - business rules for Anexo I and II (v0.1, draft), error
+  code lists, BG/BT to UBL 2.5 XPath lists
+* `aeat/2026-12-06-documentacion-spfe/` - service catalogue v0.1.7, validation description
+  v0.1.1, revised error code lists, corrected request/response examples 02-04 and 06-09
 
 Source page of the developer documentation:
 https://www.agenciatributaria.es/AEAT.desarrolladores/Desarrolladores/_menu_/Documentacion/Solucion_Publica_de_Facturacion_Electronica__SPFE_/Solucion_Publica_de_Facturacion_Electronica__SPFE_.html
