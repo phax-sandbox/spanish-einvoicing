@@ -1,6 +1,6 @@
 # AS4 relevance of the Spanish B2B e-invoicing mandate
 
-Status: 2026-12-06.
+Status: 2026-12-22.
 
 **Dear reader:** this file answers one question - *what does the Spanish mandatory B2B
 e-invoicing system mean for an AS4 implementation such as phase4?* Read section 1 first: the
@@ -31,6 +31,10 @@ History of this file:
   lists and corrected request/response examples (`aeat/2026-12-06-documentacion-spfe/`). The
   SOAP 1.1 request examples are gone. Points that changed in this pass are marked
   **(updated 2026-12-06)**.
+* **2026-12-22** - service catalogue v0.1.7 re-issued, revised error code lists and BG/BT XPath
+  list (2026-12-14), cleaned-up request examples (2026-12-16)
+  (`aeat/2026-12-22-documentacion-spfe/`). The download requests now spell the property `Role`.
+  Points that changed in this pass are marked **(updated 2026-12-22)**.
 
 Still unpublished as of 2026-11-13, and therefore still unknown:
 
@@ -40,7 +44,8 @@ Still unpublished as of 2026-11-13, and therefore still unknown:
 * access details for the PRE test environment (the endpoints are in the WSDLs).
   **(updated 2026-12-06)** AEAT announced that the certificate of its test environments changes
   on 2026-12-10, with a new root and intermediate CA - a client of the PRE endpoints must trust
-  the new chain;
+  the new chain. **(updated 2026-12-22)** The certificates are published under
+  `static_files/AEAT_Desarrolladores/EEDD/2026/CERT_P/` on the developer portal;
 * an authoritative statement on Anexo I - the version on the developer portal (2026-10-21)
   differs from the one in the BOE, see section 4.
 
@@ -243,10 +248,12 @@ issue date and filtering by the final status of issuer and/or recipient were add
 **(updated 2026-12-06)** Catalogue v0.1.7 limits both query services to **at most one request per
 hour per issuer or recipient** (depending on the role used); integrators must enforce this on
 their side, and AEAT monitors usage and may act against abuse.
+**(updated 2026-12-22)** The technical error list of 2026-12-14 adds `8052`: with
+`DateFilter` = `IssueDate` the date range may not exceed 60 days.
 The slide notes that both dates must fall inside the same period and fiscal year, and flags the
 time zone. Query-by-ID uses the same `Role` property plus an `ApplicationResponse` payload. The
-download requests use the same property, but spelt **`role`** - ebMS property names are
-case-sensitive.
+download requests use the same property; they spelt it **`role`** until **(updated 2026-12-22)**
+the examples of 2026-12-16 changed it to `Role` as well.
 
 Services and message shapes **(completed 2026-09-23** - the endpoint names for query and
 download were unknown before):
@@ -493,8 +500,8 @@ but the mechanism to discover a counterparty's endpoint and certificate is not r
     upper case.
 18. Are the `statusCode` / `statusDescription` / `id` / `issueDate` / `issuer` `PartProperties`
     of the download response a fixed vocabulary, and are they expected on other services too?
-19. **(new 2026-11-13)** Is the query/download property `Role` or `role`? Both spellings appear
-    in the examples.
+19. ~~**(new 2026-11-13)** Is the query/download property `Role` or `role`?~~
+    **(updated 2026-12-22)** Answered by the examples of 2026-12-16: `Role` everywhere.
 20. **(new 2026-11-13)** How is the new filter by final status of issuer and/or recipient
     (catalogue v0.1.5) expressed in `eb:MessageProperties`?
 
@@ -515,7 +522,7 @@ but the mechanism to discover a counterparty's endpoint and certificate is not r
   If the Spanish market converges there, `phase4-profile-peppol` / `phase4-peppol-client`
   already cover it with no new code.
 * A `phase4-profile-spain` module only becomes meaningful once a Spanish AS4 usage profile
-  actually exists - from the Ministry, AEAT, or an industry association. As of 2026-12-06
+  actually exists - from the Ministry, AEAT, or an industry association. As of 2026-12-22
   there is none.
 * The useful interim deliverable is documentation on running phase4 with **per-counterparty
   PModes**, which is what Art. 7.4 plus Art. 9 effectively force.
@@ -544,6 +551,9 @@ All quotes above come from:
   code lists, BG/BT to UBL 2.5 XPath lists
 * `aeat/2026-12-06-documentacion-spfe/` - service catalogue v0.1.7, validation description
   v0.1.1, revised error code lists, corrected request/response examples 02-04 and 06-09
+* `aeat/2026-12-22-documentacion-spfe/` - service catalogue v0.1.7 as re-issued 2026-12-14,
+  revised error code lists and BG list (2026-12-14), cleaned-up request examples 02, 03, 05-08
+  (2026-12-16)
 
 Source page of the developer documentation:
 https://www.agenciatributaria.es/AEAT.desarrolladores/Desarrolladores/_menu_/Documentacion/Solucion_Publica_de_Facturacion_Electronica__SPFE_/Solucion_Publica_de_Facturacion_Electronica__SPFE_.html
