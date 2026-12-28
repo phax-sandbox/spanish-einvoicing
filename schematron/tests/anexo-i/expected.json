@@ -1,0 +1,422 @@
+{
+  "valid-base.xml": [],
+  "valid-period.xml": [],
+  "valid-billing-reference.xml": [],
+  "valid-prepaid.xml": [],
+  "valid-supl-mino.xml": [],
+  "valid-iedmt-otros.xml": [],
+  "valid-retention.xml": [],
+  "valid-line-charges.xml": [],
+  "valid-doc-charge-taxes.xml": [],
+  "valid-cadastre.xml": [],
+  "valid-rectificativa.xml": [],
+  "valid-authorisation.xml": [],
+  "valid-two-keys.xml": [],
+  "valid-key-15.xml": [],
+  "valid-key-14-public-buyer.xml": [],
+  "valid-igic.xml": [],
+  "valid-ipsi.xml": [],
+  "valid-zero-rate.xml": [],
+  "valid-exempt.xml": [],
+  "valid-recargo-equivalencia.xml": [],
+  "valid-grupo-entidades.xml": [],
+  "valid-agencia-viajes.xml": [],
+  "valid-bienes-usados.xml": [],
+  "valid-rounding.xml": [],
+  "BR-ES-1.xml": [
+    "BR-ES-1"
+  ],
+  "BR-ES-2.xml": [
+    "BR-ES-2"
+  ],
+  "BR-ES-3.xml": [
+    "BR-ES-3"
+  ],
+  "BR-ES-4.xml": [
+    "BR-ES-4"
+  ],
+  "BR-ES-5.xml": [
+    "BR-ES-5"
+  ],
+  "BR-ES-6.xml": [
+    "BR-ES-6"
+  ],
+  "BR-ES-7.xml": [
+    "BR-ES-7"
+  ],
+  "BR-ES-8.xml": [
+    "BR-ES-8"
+  ],
+  "BR-ES-9.xml": [
+    "BR-ES-9"
+  ],
+  "BR-ES-9-foreign.xml": [],
+  "BR-ES-10.xml": [
+    "BR-ES-10"
+  ],
+  "BR-ES-11.xml": [
+    "BR-ES-11"
+  ],
+  "BR-ES-12.xml": [
+    "BR-ES-12"
+  ],
+  "BR-ES-13.xml": [
+    "BR-ES-13"
+  ],
+  "BR-ES-14.xml": [
+    "BR-ES-14"
+  ],
+  "BR-ES-15.xml": [
+    "BR-ES-15"
+  ],
+  "BR-ES-16.xml": [
+    "BR-ES-16"
+  ],
+  "BR-ES-17.xml": [
+    "BR-ES-17"
+  ],
+  "BR-ES-18.xml": [
+    "BR-ES-18"
+  ],
+  "BR-ES-19.xml": [
+    "BR-ES-19"
+  ],
+  "BR-ES-20.xml": [
+    "BR-ES-20",
+    "BR-ES-CO-13"
+  ],
+  "BR-ES-21.xml": [
+    "BR-ES-21"
+  ],
+  "BR-ES-22.xml": [
+    "BR-ES-22"
+  ],
+  "BR-ES-23.xml": [
+    "BR-ES-23"
+  ],
+  "BR-ES-24.xml": [
+    "BR-ES-24"
+  ],
+  "BR-ES-25.xml": [
+    "BR-ES-25"
+  ],
+  "BR-ES-26.xml": [
+    "BR-ES-26"
+  ],
+  "BR-ES-27.xml": [
+    "BR-ES-27"
+  ],
+  "BR-ES-28.xml": [
+    "BR-ES-28"
+  ],
+  "BR-ES-29.xml": [
+    "BR-ES-29"
+  ],
+  "BR-ES-30.xml": [
+    "BR-ES-30"
+  ],
+  "BR-ES-31.xml": [
+    "BR-ES-31"
+  ],
+  "BR-ES-32-length.xml": [
+    "BR-ES-32"
+  ],
+  "BR-ES-32-length-trimmed.xml": [],
+  "BR-ES-32-chars.xml": [
+    "BR-ES-32"
+  ],
+  "BR-ES-CO-1.xml": [
+    "BR-ES-CO-1"
+  ],
+  "BR-ES-CO-2.xml": [
+    "BR-ES-CO-2"
+  ],
+  "BR-ES-CO-4.xml": [
+    "BR-ES-CO-4"
+  ],
+  "BR-ES-CO-5.xml": [
+    "BR-ES-CO-5"
+  ],
+  "BR-ES-CO-6.xml": [
+    "BR-ES-CO-6"
+  ],
+  "BR-ES-CO-7.xml": [
+    "BR-ES-CO-7"
+  ],
+  "BR-ES-CO-8.xml": [
+    "BR-ES-CO-8"
+  ],
+  "BR-ES-CO-9.xml": [
+    "BR-ES-CO-9"
+  ],
+  "BR-ES-CO-10.xml": [
+    "BR-ES-CO-10"
+  ],
+  "BR-ES-CO-11.xml": [
+    "BR-ES-CO-11"
+  ],
+  "BR-ES-CO-12.xml": [
+    "BR-ES-CO-12"
+  ],
+  "BR-ES-CO-13.xml": [
+    "BR-ES-CO-13"
+  ],
+  "BR-ES-CO-14.xml": [
+    "BR-ES-CO-14"
+  ],
+  "BR-ES-CO-15-sum.xml": [
+    "BR-ES-CO-15"
+  ],
+  "BR-ES-CO-15-bt179.xml": [
+    "BR-ES-CO-15"
+  ],
+  "BR-ES-CO-16.xml": [
+    "BR-ES-CO-16"
+  ],
+  "BR-ES-CO-16-iee-amount.xml": [
+    "BR-ES-CO-16"
+  ],
+  "BR-ES-CO-16-iee-rate.xml": [
+    "BR-ES-CO-16"
+  ],
+  "BR-ES-CO-17.xml": [
+    "BR-ES-CO-17"
+  ],
+  "BR-ES-CO-18.xml": [
+    "BR-ES-CO-18"
+  ],
+  "BR-ES-CO-19.xml": [
+    "BR-ES-CO-19"
+  ],
+  "BR-ES-CO-25.xml": [
+    "BR-ES-CO-25"
+  ],
+  "BR-ES-IVA-CR-1.xml": [
+    "BR-ES-IVA-CR-1"
+  ],
+  "BR-ES-IVA-CR-2.xml": [
+    "BR-ES-IVA-CR-2"
+  ],
+  "BR-ES-IVA-CR-3.xml": [
+    "BR-ES-IVA-CR-3"
+  ],
+  "BR-ES-IVA-CR-4.xml": [
+    "BR-ES-IVA-CR-4"
+  ],
+  "BR-ES-IVA-CR-5.xml": [
+    "BR-ES-IVA-CR-5"
+  ],
+  "BR-ES-IVA-CR-6.xml": [
+    "BR-ES-IVA-CR-6"
+  ],
+  "BR-ES-IVA-CR-7.xml": [
+    "BR-ES-IVA-CR-7"
+  ],
+  "BR-ES-IVA-CR-8.xml": [
+    "BR-ES-IVA-CR-8"
+  ],
+  "BR-ES-IVA-CR-9.xml": [
+    "BR-ES-IVA-CR-9"
+  ],
+  "BR-ES-IVA-CR-10.xml": [
+    "BR-ES-IVA-CR-10",
+    "BR-ES-IVA-CR-14"
+  ],
+  "BR-ES-IVA-CR-11.xml": [
+    "BR-ES-IVA-CR-11",
+    "BR-ES-IVA-CR-13"
+  ],
+  "BR-ES-IVA-CR-12.xml": [
+    "BR-ES-IVA-CR-12"
+  ],
+  "BR-ES-IVA-CR-13.xml": [
+    "BR-ES-IVA-CR-13"
+  ],
+  "BR-ES-IVA-CR-14.xml": [
+    "BR-ES-IVA-CR-14"
+  ],
+  "BR-ES-IVA-CR-15.xml": [
+    "BR-ES-IVA-CR-15"
+  ],
+  "BR-ES-IVA-CR-16.xml": [
+    "BR-ES-IVA-CR-16"
+  ],
+  "BR-ES-IVA-CR-17.xml": [
+    "BR-ES-IVA-CR-17"
+  ],
+  "BR-ES-IVA-CR-18.xml": [
+    "BR-ES-IVA-CR-18"
+  ],
+  "BR-ES-IVA-CR-19.xml": [
+    "BR-ES-IVA-CR-19"
+  ],
+  "BR-ES-IVA-CR-20.xml": [
+    "BR-ES-IVA-CR-20"
+  ],
+  "BR-ES-IVA-CR-21.xml": [
+    "BR-ES-6",
+    "BR-ES-IVA-CR-21"
+  ],
+  "BR-ES-IVA-CR-22.xml": [
+    "BR-ES-IVA-CR-22"
+  ],
+  "BR-ES-IVA-CR-23.xml": [
+    "BR-ES-IVA-CR-23"
+  ],
+  "BR-ES-IGIC-CR-1.xml": [
+    "BR-ES-IGIC-CR-1"
+  ],
+  "BR-ES-IGIC-CR-3.xml": [
+    "BR-ES-IGIC-CR-3"
+  ],
+  "BR-ES-IGIC-CR-3-valid-17.xml": [],
+  "BR-ES-IGIC-CR-19.xml": [
+    "BR-ES-IGIC-CR-19"
+  ],
+  "BR-ES-IPSI-CR-1.xml": [
+    "BR-ES-IPSI-CR-1"
+  ],
+  "BR-ES-IPSI-CR-3.xml": [
+    "BR-ES-IPSI-CR-3"
+  ],
+  "BR-ES-IPSI-CR-8.xml": [
+    "BR-ES-IPSI-CR-8"
+  ],
+  "BR-ES-S-1.xml": [
+    "BR-ES-S-1"
+  ],
+  "BR-ES-S-1-allowance.xml": [
+    "BR-ES-S-1"
+  ],
+  "BR-ES-S-2.xml": [
+    "BR-ES-S-2"
+  ],
+  "BR-ES-S-3.xml": [
+    "BR-ES-S-3"
+  ],
+  "BR-ES-S-4.xml": [
+    "BR-ES-S-4"
+  ],
+  "BR-ES-S-4-vat.xml": [],
+  "BR-ES-S-5.xml": [
+    "BR-ES-S-5"
+  ],
+  "BR-ES-Z-1.xml": [
+    "BR-ES-Z-1"
+  ],
+  "BR-ES-Z-1-natural-person.xml": [
+    "BR-ES-Z-1"
+  ],
+  "BR-ES-Z-1-388.xml": [],
+  "BR-ES-Z-2.xml": [
+    "BR-ES-Z-2"
+  ],
+  "BR-ES-Z-3.xml": [
+    "BR-ES-Z-3"
+  ],
+  "BR-ES-E-1.xml": [
+    "BR-ES-E-1"
+  ],
+  "BR-ES-E-1-es.xml": [
+    "BR-ES-E-1"
+  ],
+  "BR-ES-E-2.xml": [
+    "BR-ES-E-2"
+  ],
+  "BR-ES-E-3.xml": [
+    "BR-ES-E-3"
+  ],
+  "BR-ES-E-4.xml": [
+    "BR-ES-E-4"
+  ],
+  "BR-ES-E-5.xml": [
+    "BR-ES-E-5"
+  ],
+  "BR-ES-AE-1.xml": [
+    "BR-ES-AE-1"
+  ],
+  "BR-ES-O-1.xml": [
+    "BR-ES-O-1"
+  ],
+  "BR-ES-G-1.xml": [
+    "BR-ES-G-1"
+  ],
+  "BR-ES-L-1.xml": [
+    "BR-ES-L-1"
+  ],
+  "BR-ES-L-2.xml": [
+    "BR-ES-L-2"
+  ],
+  "BR-ES-L-3.xml": [
+    "BR-ES-L-3"
+  ],
+  "BR-ES-L-3-valid.xml": [],
+  "BR-ES-M-1.xml": [
+    "BR-ES-M-1"
+  ],
+  "BR-ES-M-2.xml": [
+    "BR-ES-M-2"
+  ],
+  "BR-ES-N-1.xml": [
+    "BR-ES-N-1"
+  ],
+  "BR-ES-N-2.xml": [
+    "BR-ES-N-2",
+    "BR-ES-N-5"
+  ],
+  "BR-ES-N-3.xml": [
+    "BR-ES-N-3"
+  ],
+  "BR-ES-N-4.xml": [
+    "BR-ES-N-4"
+  ],
+  "BR-ES-N-5.xml": [
+    "BR-ES-N-5"
+  ],
+  "BR-ES-N-5-1.75.xml": [],
+  "BR-ES-N-7.xml": [
+    "BR-ES-N-7"
+  ],
+  "BR-ES-N-8.xml": [
+    "BR-ES-N-8"
+  ],
+  "BR-ES-N-9.xml": [
+    "BR-ES-N-9"
+  ],
+  "BR-ES-N-12.xml": [
+    "BR-ES-N-12"
+  ],
+  "BR-ES-D-1.xml": [
+    "BR-ES-D-1"
+  ],
+  "BR-ES-D-2.xml": [
+    "BR-ES-D-2"
+  ],
+  "BR-ES-D-3.xml": [
+    "BR-ES-D-3"
+  ],
+  "BR-ES-D-4.xml": [
+    "BR-ES-D-4"
+  ],
+  "BR-ES-D-5.xml": [
+    "BR-ES-D-5"
+  ],
+  "BR-ES-D-6.xml": [
+    "BR-ES-D-6"
+  ],
+  "BR-ES-D-7.xml": [
+    "BR-ES-D-7"
+  ],
+  "BR-ES-F-1.xml": [
+    "BR-ES-F-1"
+  ],
+  "BR-ES-F-2.xml": [
+    "BR-ES-F-2"
+  ],
+  "BR-ES-F-4.xml": [
+    "BR-ES-F-4"
+  ],
+  "BR-ES-F-7.xml": [
+    "BR-ES-F-7"
+  ]
+}

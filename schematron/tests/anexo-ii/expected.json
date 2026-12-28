@@ -1,0 +1,62 @@
+{
+  "valid-payment.xml": [],
+  "valid-payment-shipment.xml": [],
+  "valid-rejection.xml": [],
+  "valid-settlement.xml": [],
+  "valid-default.xml": [],
+  "valid-cancel-payment.xml": [],
+  "BR-PAGO-1.xml": [
+    "BR-PAGO-1"
+  ],
+  "BR-PAGO-3.xml": [
+    "BR-PAGO-3"
+  ],
+  "BR-PAGO-4.xml": [
+    "BR-PAGO-4"
+  ],
+  "BR-PAGO-7.xml": [
+    "BR-PAGO-7"
+  ],
+  "BR-PAGO-9-none.xml": [
+    "BR-PAGO-9"
+  ],
+  "BR-PAGO-9-both.xml": [
+    "BR-PAGO-9"
+  ],
+  "BR-RECHAZO-1.xml": [
+    "BR-RECHAZO-1"
+  ],
+  "BR-RECHAZO-3.xml": [
+    "BR-RECHAZO-3"
+  ],
+  "BR-RECHAZO-4.xml": [
+    "BR-RECHAZO-4"
+  ],
+  "BR-RECHAZO-5.xml": [
+    "BR-RECHAZO-5"
+  ],
+  "BR-COBRO-1.xml": [
+    "BR-COBRO-1"
+  ],
+  "BR-COBRO-3.xml": [
+    "BR-COBRO-3"
+  ],
+  "BR-COBRO-4.xml": [
+    "BR-COBRO-4"
+  ],
+  "BR-COBRO-6.xml": [
+    "BR-COBRO-6"
+  ],
+  "BR-IMPAGO-1.xml": [
+    "BR-IMPAGO-1"
+  ],
+  "BR-IMPAGO-3.xml": [
+    "BR-IMPAGO-3"
+  ],
+  "BR-IMPAGO-4.xml": [
+    "BR-IMPAGO-4"
+  ],
+  "BR-IMPAGO-6.xml": [
+    "BR-IMPAGO-6"
+  ]
+}

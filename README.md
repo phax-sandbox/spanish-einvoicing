@@ -9,7 +9,7 @@ repository, including its history.
 
 Everything below is derived from the documents stored in this repository, not from secondary sources.
 
-Status: 2026-12-22.
+Status: 2026-12-28.
 
 ## Why this is relevant for phase4
 
@@ -50,6 +50,10 @@ See [AS4-relevance.md](AS4-relevance.md) for the detailed analysis and the list 
   `4028` changed), revised error code lists (`errores_negocio` now UTF-8 too) and corrected
   BG/BT XPath list
 * 2026-12-16 - request examples 02, 03, 05-08 cleaned up (download requests now use `Role`)
+* 2026-12-22 - business rules for Anexo I and Anexo II v0.2 (new rules incl. BR-ES-32, BR-ES-CO-25 and
+  BR-PAGO-9, revised rules, removed BR-ES-O-2)
+* 2026-12-23 - revised business error code list (new BR-ES-13, BR-ES-32, SPFE-CORE-58, SPFE-CORE-69 and
+  SPFE-LIST-21 messages)
 * ~2027-08-06 - latest date for the SPFE to be available (Order DA segunda: at least two months
   before the first effective application)
 * ~2027-10-06 - e-invoicing and payment reporting for turnover > EUR 8 m; obligations for private
@@ -74,6 +78,8 @@ an entry into force on 2026-10-01.
 | [aeat/2026-11-23-documentacion-spfe/](aeat/2026-11-23-documentacion-spfe/) | Business rules for Anexo I (BR-ES-1 to BR-ES-31 plus rules per regime and VAT category) and Anexo II, both v0.1 of 2026-11-19 and still drafts; error code lists (business `RULE_*` and technical 4xxx/5xxx/8xxx); BG/BT to UBL 2.5 XPath lists incl. BG-ES/BT-ES; WSDL package (only `LEEME.txt` changed); service catalogue v0.1.5 (revision table and one endpoint corrected). Unchanged files are not repeated. No Schematron or other machine-readable rules |
 | [aeat/2026-12-06-documentacion-spfe/](aeat/2026-12-06-documentacion-spfe/) | Service catalogue v0.1.7 (2026-11-30); validation description v0.1.1 (2026-11-24); revised error code lists (2026-11-30, `errores_tecnicos` now UTF-8); request/response examples 02-04 and 06-09 as re-published 2026-11-19/23 (example 05 is unchanged). Unchanged files are not repeated. Still no Schematron or other machine-readable rules |
 | [aeat/2026-12-22-documentacion-spfe/](aeat/2026-12-22-documentacion-spfe/) | Service catalogue v0.1.7 as re-issued on 2026-12-14 (only error `4028` reworded); revised error code lists (2026-12-14, both UTF-8 now, new BR-ES-08 to 11, SPFE-LIST-18 to 20 and `8052`); `bg_invoice.properties` with the BG-ES-2 XPath corrected; request/response examples 02, 03 and 05-08 as re-published 2026-12-16 (04 and 09 are unchanged). Unchanged files are not repeated. Still no Schematron or other machine-readable rules |
+| [aeat/2026-12-28-documentacion-spfe/](aeat/2026-12-28-documentacion-spfe/) | Business rules for Anexo I and Anexo II, both v0.2 of 2026-12-22 (still drafts); `errores_negocio.properties` of 2026-12-23. Unchanged files are not repeated. Still no Schematron or other machine-readable rules |
+| [schematron/](schematron/) | Unofficial Schematron of the AEAT business rules of Anexo I and Anexo II v0.2, with test files; see [schematron/README.md](schematron/README.md) for the rules not implemented and the interpretations |
 
 In each `documentacion-spfe` folder, `soap/` and `wsdl/` hold the extracted contents of the ZIP
 files next to them.
